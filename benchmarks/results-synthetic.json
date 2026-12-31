@@ -1,0 +1,156 @@
+{
+ "documents": 300,
+ "seed": 101,
+ "clean_documents": 100,
+ "clean_documents_with_alarm": 0,
+ "rules": {
+  "percentage_mismatch": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "lang:en": {
+   "tp": 289,
+   "fp": 0,
+   "fn": 7,
+   "precision": 1.0,
+   "recall": 0.9763513513513513,
+   "f1": 0.988034188034188
+  },
+  "overall": {
+   "tp": 378,
+   "fp": 0,
+   "fn": 7,
+   "precision": 1.0,
+   "recall": 0.9818181818181818,
+   "f1": 0.9908256880733944
+  },
+  "sample_size_conflict": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 7,
+   "precision": 1.0,
+   "recall": 0.72,
+   "f1": 0.8372093023255813
+  },
+  "subgroup_total": {
+   "tp": 43,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "p_value_mismatch": {
+   "tp": 39,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "ci_excludes_estimate": {
+   "tp": 35,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "table_total": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "f1_inconsistent": {
+   "tp": 39,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "citation_without_entry": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "uncited_reference": {
+   "tp": 44,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "abstract_metric_table": {
+   "tp": 44,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "lang:id": {
+   "tp": 89,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_examples": [
+  {
+   "doc": 52,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 70,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 80,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 86,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 238,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 260,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  },
+  {
+   "doc": 286,
+   "lang": "en",
+   "rule": "sample_size_conflict",
+   "kind": "fn"
+  }
+ ]
+}

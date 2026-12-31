@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #fafafa; --panel: #ffffff; --ink: #111827; --muted: #5b6678; --line: #e2e8f0; --soft: #f1f5f9;
+  --blue: #2563eb; --violet: #7c3aed; --green: #047857; --amber: #b45309; --coral: #dc2626; --gray: #64748b;
+}
+.dark {
+  --bg: #0b1324; --panel: #111827; --ink: #e5e9f0; --muted: #9aa5b8; --line: #263247; --soft: #1a2438;
+  --blue: #6a9bff; --violet: #b18cff; --green: #34d399; --amber: #fbbf24; --coral: #f87171; --gray: #94a3b8;
+}
+body { background: var(--bg); color: var(--ink); font-family: "Inter Variable", system-ui, sans-serif; }
+.serif { font-family: "Source Serif 4 Variable", Georgia, serif; }
+.mono { font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-size: 0.85em; overflow-wrap: anywhere; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+@layer components {
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 40px; padding: .45rem .9rem;
+         border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: .875rem; font-weight: 500; cursor: pointer; }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .btn-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+  .btn-danger { color: var(--coral); }
+  .input { width: 100%; min-height: 40px; padding: .45rem .65rem; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); font-size: .875rem; }
+  .muted { color: var(--muted); }
+  .chip { display: inline-block; border: 1px solid currentColor; border-radius: 999px; padding: 0 .5rem; font-size: .72rem; font-weight: 600; line-height: 1.5; }
+  .note { border-left: 3px solid var(--amber); background: var(--soft); padding: .6rem .8rem; border-radius: 6px; font-size: .85rem; }
+  .prose-page h2 { font-weight: 600; font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  .prose-page p, .prose-page li { line-height: 1.65; font-size: .93rem; margin-bottom: .5rem; }
+  .prose-page ul { list-style: disc; padding-left: 1.2rem; }
+}
+
+mark.hl { color: inherit; background: color-mix(in srgb, var(--c) 18%, transparent); border-bottom: 2px solid var(--c); cursor: pointer; border-radius: 2px; }
+mark.hl.on { background: color-mix(in srgb, var(--c) 42%, transparent); box-shadow: 0 0 0 2px var(--c); }
